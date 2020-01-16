@@ -1,2 +1,2 @@
-![ERP diagram](/TestGuruERPDiagram.svg)
+![ERP diagram](TestGuruERPDiagram.svg)
 
