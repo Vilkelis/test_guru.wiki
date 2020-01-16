@@ -1,3 +1,2 @@
-![ERP diagram](TestGuruERPDiagram.svg)
-![Database Schema](images/schema.svg)
+![ERP diagram](images/TestGuruERPDiagram.svg)
 
