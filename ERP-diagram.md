@@ -1,1 +1,1 @@
-Hello!
+![ERP diagram](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1#G1gS3Vbh93Ejkb_7YitqaL-sH8CBUlof5R)
